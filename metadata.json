@@ -1,0 +1,6 @@
+{
+  "name": "Novenix",
+  "description": "Official Android companion and electronic R&D engineering portal for Novenix Technology Group (novenix.tech).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

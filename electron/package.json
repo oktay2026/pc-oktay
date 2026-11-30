@@ -1,0 +1,33 @@
+{
+  "name": "novenix-pc-desktop",
+  "version": "1.0.0",
+  "description": "Novenix PC Desktop App (Windows .exe builder)",
+  "main": "main.cjs",
+  "scripts": {
+    "dist:win": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.aistudio.novenix.nvxtech",
+    "productName": "Novenix",
+    "artifactName": "novenix-pc-app.${ext}",
+    "directories": {
+      "output": "../release-win"
+    },
+    "files": [
+      "main.cjs",
+      "../dist/**/*",
+      "../public/pwa-512x512.png"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "icon": "../public/pwa-512x512.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

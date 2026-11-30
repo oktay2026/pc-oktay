@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Novenix</string>
+    <string name="brand_full_name">Novenix Technology Group</string>
+    <string name="brand_tagline">Electronic R&amp;D, Embedded Systems &amp; Turnkey Hardware</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_solutions">Solutions</string>
+    <string name="nav_lab">R&amp;D Lab</string>
+    <string name="nav_portal">Web</string>
+    <string name="nav_contact">Connect</string>
+</resources>

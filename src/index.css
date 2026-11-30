@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/space_grotesk.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/jetbrains_mono.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --nvx-bg: #f3f6fb;
+  --nvx-surface: #ffffff;
+  --nvx-container: #e6edf7;
+  --nvx-elevated: #dce6f4;
+  --nvx-primary: #007d6b;
+  --nvx-on-primary: #ffffff;
+  --nvx-primary-container: #c5f7ec;
+  --nvx-on-primary-container: #00211b;
+  --nvx-secondary: #0369a1;
+  --nvx-secondary-container: #d6eeff;
+  --nvx-tertiary: #b45309;
+  --nvx-text: #0f172a;
+  --nvx-muted: #475569;
+  --nvx-outline: #cbd5e1;
+  --nvx-outline-variant: #e2e8f0;
+  --nvx-circuit-line: rgba(0, 125, 107, 0.07);
+  --nvx-circuit-node: rgba(3, 105, 161, 0.13);
+}
+
+html.dark {
+  --nvx-bg: #070d19;
+  --nvx-surface: #0d1628;
+  --nvx-container: #15223b;
+  --nvx-elevated: #1d2e4e;
+  --nvx-primary: #00e5c3;
+  --nvx-on-primary: #00201b;
+  --nvx-primary-container: #003b33;
+  --nvx-on-primary-container: #00e5c3;
+  --nvx-secondary: #38bdf8;
+  --nvx-secondary-container: #0c3652;
+  --nvx-tertiary: #f59e0b;
+  --nvx-text: #f1f5f9;
+  --nvx-muted: #94a3b8;
+  --nvx-outline: #283a5e;
+  --nvx-outline-variant: #1e2d4a;
+  --nvx-circuit-line: rgba(0, 229, 195, 0.08);
+  --nvx-circuit-node: rgba(56, 189, 248, 0.14);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: var(--nvx-bg);
+    color: var(--nvx-text);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.novenix-circuit-bg {
+  background-image:
+    radial-gradient(circle at 36px 36px, var(--nvx-circuit-node) 2px, transparent 2.5px),
+    linear-gradient(to right, var(--nvx-circuit-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--nvx-circuit-line) 1px, transparent 1px);
+  background-size: 72px 72px, 36px 36px, 36px 36px;
+}
